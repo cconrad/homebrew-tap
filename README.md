@@ -1,5 +1,11 @@
 # Cconrad Tap
 
+## Formulae
+
+| Formula | Description |
+| --- | --- |
+| `passage` | [passage](https://github.com/FiloSottile/passage), the fork of password-store that uses age instead of GnuPG. Pulls in `gnu-getopt` on macOS and hardcodes its path, fixing `getopt: No such file or directory`. |
+
 ## How do I install packages?
 
 `brew install cconrad/tap/<package>`
